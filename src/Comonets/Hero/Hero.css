@@ -1,0 +1,122 @@
+#Hero {
+    padding-top: 80px;
+    background: linear-gradient(148.9deg, #070320 18.81%, #3B2A9F 199.4%);
+
+}
+
+.hero-cm {
+    display: flex;
+    align-items: center;
+    justify-content: end;
+
+}
+
+.hero-cn {
+    display: flex;
+    align-items: center;
+    justify-content: end;
+}
+
+.tex-1 h2 {
+    font-family: "Poppins";
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 155%;
+    letter-spacing: 0%;
+    color: rgba(232, 125, 14, 1);
+}
+
+.tex-1 h1 {
+    font-family: "Poppins";
+    font-weight: 700;
+    font-size: 50px;
+    line-height: 155%;
+    letter-spacing: 0%;
+    color: rgba(255, 255, 255, 1);
+    padding-top: 10px;
+
+}
+
+.tex-1 p {
+    font-family: "Poppins";
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 200%;
+    letter-spacing: 0%;
+    color: rgba(255, 255, 255, 1);
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.btn-1 {
+    width: 195px;
+    height: 53px;
+    background: linear-gradient(92.48deg, #D80027 2.08%, #FB9E3C 117.25%);
+    border: none;
+    border-radius: 40px;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.45s ease;
+    box-shadow: 0 6px 20px rgba(251, 158, 60, 0.35);
+}
+
+.btn-1::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -120%;
+    width: 50%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.35), transparent);
+    transition: left 0.7s ease;
+}
+
+.btn-1:hover::before {
+    left: 120%;
+}
+
+.btn-1::after {
+    content: '';
+    position: absolute;
+    inset: -2px;
+    border-radius: 42px;
+    background: linear-gradient(45deg, #ff3366, #ffaa00, #00ccff, #ff3366);
+    background-size: 400%;
+    opacity: 0;
+    z-index: -1;
+    filter: blur(12px);
+    transition: opacity 0.5s ease;
+    animation: gradientFlow 10s linear infinite paused;
+}
+
+.btn-1:hover::after {
+    opacity: 0.65;
+    animation-play-state: running;
+}
+
+.btn-1:hover {
+    background: linear-gradient(92deg, #00b8ff, #007aff);
+    box-shadow: 0 12px 35px rgba(0, 184, 255, 0.55);
+}
+
+.btn-1:active {
+    transform: scale(0.96);
+    box-shadow: 0 4px 15px rgba(0, 184, 255, 0.4);
+}
+
+@keyframes gradientFlow {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    100% {
+        background-position: 400% 50%;
+    }
+}

@@ -1,0 +1,42 @@
+.A-1 {
+    font-family: "Poppins";
+    font-weight: 600;
+    font-size: 30px;
+    line-height: 188%;
+    letter-spacing: 0%;
+    color: rgba(255, 255, 255, 1);
+    padding-bottom: 20px;
+    padding-top: 20px;
+}
+
+.A-2 {
+    font-family: "Poppins";
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 188%;
+    letter-spacing: 0%;
+    color: rgba(255, 255, 255, 1);
+    padding-bottom: 30px;
+}
+
+#About {
+    background: linear-gradient(148.9deg, #070320 18.81%, #3B2A9F 199.4%);
+    padding-bottom: 40px;
+}
+
+.cl {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.cl img {
+    width: 1246px;
+    height: 462px;
+    top: 1921px;
+    left: 180px;
+    opacity: 1;
+    border-radius: 5px;
+
+}

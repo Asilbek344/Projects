@@ -1,0 +1,29 @@
+#fot {
+    background: linear-gradient(148.9deg, #070320 18.81%, #3B2A9F 199.4%);
+    padding-top: 20px;
+    padding-bottom: 30px;
+}
+
+
+.ft-cn {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.ft-cn ul {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.ft-cn ul li a {
+    color: #ffffff;
+
+}
+
+.ft-cn ul li a:hover {
+    color: aqua;
+    text-decoration: dotted;
+}

@@ -1,0 +1,38 @@
+.blog-cn {
+    background-image: url(./imeges/Xv.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 100vh;
+    /* butun ekran */
+
+    /* height: 800px;
+     */
+
+}
+
+#blog {
+    padding-top: 200px;
+    padding-bottom: 90px;
+    background: linear-gradient(148.9deg, #070320 18.81%, #3B2A9F 199.4%);
+}
+.blog-cn h1{
+    font-family: "Poppins";
+font-weight: 700;
+font-size: 30px;
+line-height: 188%;
+letter-spacing: 0%;
+text-align: center;
+color: rgba(255, 255, 255, 1);
+padding-top: 200px;
+padding-bottom: 30px;
+}
+.blog-cn p{
+    font-family: "Poppins";
+font-weight: 400;
+font-size: 16px;
+line-height: 188%;
+letter-spacing: 0%;
+text-align: center;
+color: rgba(255, 255, 255, 1);
+}

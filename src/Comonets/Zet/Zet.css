@@ -1,0 +1,44 @@
+.v-1 {
+    font-family: "Poppins";
+    font-weight: 700;
+    font-size: 30px;
+    line-height: 188%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: rgba(255, 255, 255, 1);
+    padding-top: 30px;
+}
+
+.v-2 {
+    font-family: "Poppins";
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 188%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: rgba(255, 255, 255, 1);
+    padding-top: 10px;
+}
+
+#Ved {
+    background: linear-gradient(148.9deg, #070320 18.81%, #3B2A9F 199.4%);
+}
+
+.ved-cn {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    gap: 30px;
+    justify-content: center;
+    padding-top: 20px;
+    padding-bottom: 40px;
+}
+
+.G {
+    width: 346px;
+    height: 223px;
+    top: 3935px;
+    left: 135px;
+    opacity: 1;
+    border-radius: 20px;
+    padding-left: 90px;
+}
